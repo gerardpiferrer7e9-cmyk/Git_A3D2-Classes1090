@@ -1,0 +1,226 @@
+header {
+  background-color: #5589f9;
+  padding: 6px;
+  justify-content: space-around;
+  border-bottom: 2px solid white;
+
+}
+
+header a {
+  background-color: #83a8f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  padding: 5px 25px;
+  margin: 0 5px;
+  display: inline-block;
+
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: right;
+    gap: 15px;
+}
+
+nav ul li {
+    display: inline-block;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(180deg, #5b9de8 0%, #ffffff 60%);
+  text-align: justify;
+  font-family: serif;
+
+
+
+}
+
+#about {
+  margin-left: 5%;
+}
+
+#about h2 {
+  color: black;
+  font-size: 30px;
+}
+
+.sobreMi {
+  background-color: #c1d8fd;
+  text-align: justify;
+  border-radius: 50px;
+  width: 35%;
+  padding: 50px;
+  margin-left: 12%;
+  box-shadow: 0px 2px 5px rgb(112, 112, 112);
+
+
+}
+
+.informacion {
+  background-color: #c1d8fd;
+  text-align: justify;
+  border-radius: 50px;
+  width: auto;
+  padding: 10px;
+  display: flex;
+  box-shadow: 0px 2px 5px rgb(112, 112, 112);
+
+}
+
+.informacion-grupo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  margin-right: 65px;
+
+}
+
+.sobreMi-container {
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+
+.miFoto {
+  border-radius: 25%;
+  width: 200px;
+  height: 200px;
+
+}
+
+#info {
+  box-shadow: 0px 2px 5px rgb(205, 204, 204);
+  width: 45%;
+  box-sizing: border-box;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #c1d8fd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 20px;
+
+}
+
+.pInfo {
+  margin-left: 50px;
+  margin-right: 50px;
+
+}
+
+.botones {
+  display: flex;
+  gap: 20px;
+}
+
+.buttonVerProyectos {
+  min-width: 100px;
+  padding: 10px 16px;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: 2px solid #2563eb;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+
+
+}
+
+.buttonCV {
+  min-width: 100px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border: 2px solid #2563eb;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+
+
+
+}
+
+.proyectosWeb-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#ProyectosWeb h2 {
+  color: black;
+  font-size: 30px;
+  margin-left: 70px;
+}
+
+.tituloProyectoWeb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.proyectoKidney {
+  width: 50%;
+  max-width: 500px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0px 2px 5px rgb(205, 204, 204);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.proyectoNutrishaker {
+  width: 50%;
+  max-width: 500px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0px 2px 5px rgb(205, 204, 204);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#Proyectos3D h3 {
+  color: black;
+  font-size: 30px;
+  margin-left: 70px;
+}
+
+.proyectos3d-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.proyecto3d {
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0px 2px 5px rgb(205, 204, 204);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.proyectos3d-container>div:nth-child(3),
+.proyectos3d-container>div:nth-child(4) {
+  margin-left: 40px;
+}
